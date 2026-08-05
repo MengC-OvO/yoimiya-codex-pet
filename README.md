@@ -1,6 +1,6 @@
 # Yoimiya Codex Pet
 
-A custom animated Codex pet inspired by Yoimiya-style warm chibi fireworks energy.
+A custom animated Codex pet 
 
 ## Preview
 
